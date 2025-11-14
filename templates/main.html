@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        li>img{
+        /* border: 2px solid; */
+        height: 50px;
+        width: 130px;
+    }
+    nav{
+        /* font-family: 'Proxima Nova'; */
+        /* border: 1px solid red; */
+        display: flex;
+        justify-content: space-evenly;
+        list-style: none;
+        align-items: center;
+        height: 90px;
+        font-size: 20px;
+    }
+    #l1{
+        color: hsl(19, 100%, 50%);
+    }
+    nav>li:hover{
+        color: hsl(19, 100%, 50%);
+        cursor: pointer;
+
+    }
+    </style>
+     <nav>
+    <li><img src="https://www.swiggy.com/corporate/wp-content/uploads/2024/10/footer-logo.webp" alt=""></li>
+    <li id="l1">About Swiggy</li>
+    <li>Our Businesses</li>
+    <li>Delevering For Everyone</li>
+    <li>Newsroom</li>
+    <li>Invester Relations</li>
+    <li>Sustainability</li>
+    <li>Contact us</li>
+   </nav>
+</body>
+</html>
+   {% block content %}
+   
+   
+   {% endblock content %}
+
